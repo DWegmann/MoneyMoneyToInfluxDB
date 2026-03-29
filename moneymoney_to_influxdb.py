@@ -32,7 +32,7 @@ def bank_code(account: dict) -> str:
 def build_points(accounts: list[dict], measurement: str) -> list[Point]:
     points = []
     for acc in accounts:
-        if acc.get("portfolio") or acc.get("group"):
+        if acc.get("group"):
             continue
 
         for balance_entry in acc.get("balance", []):
