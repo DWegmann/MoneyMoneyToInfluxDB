@@ -20,8 +20,6 @@ I wanted to create this app to have my account balances in influxdb so I can see
 - Supports multiple currencies per account
 - Groups accounts by bank code as InfluxDB tags
 - Can be run manually or scheduled via `cron` / `launchd`
-- Dry-run mode: prints InfluxDB Line Protocol to the console
-  without writing anything
 
 ---
 
