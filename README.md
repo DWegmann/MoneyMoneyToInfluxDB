@@ -37,8 +37,6 @@ I wanted to create this app to have my account balances in influxdb so I can see
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/moneymoney-to-influxdb.git
-cd moneymoney-to-influxdb
 
 # 2. Install dependencies
 pip install -r requirements.txt
