@@ -4,3 +4,5 @@ org = my-org
 token = my-token
 bucket = moneymoney
 measurement = account_balance
+portfolio_measurement = portfolio_position
+dry_run = true
